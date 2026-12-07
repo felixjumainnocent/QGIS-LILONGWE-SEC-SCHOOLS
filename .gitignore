@@ -1,0 +1,6 @@
+*.zip
+*.qgs~
+*.qgz~
+*.gpkg-journal
+*.DS_Store
+Thumbs.db
